@@ -1,0 +1,39 @@
+
+.main-container {
+    width: 30%;
+    height: 90vh;
+    border: 1px solid gray;
+    position: relative;
+    margin: 30px 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+}
+
+.text-container {
+    position: absolute;
+    width: 65%;
+    bottom: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+    gap: 5px;
+}
+
+.create-button {
+    background-color: #6c25ff;
+    color: #fff;
+    height: 30px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.login-button {
+    background-color: #cebafc;
+    color: #000;
+    height: 30px;
+    border-radius: 5px;
+    cursor: pointer;
+}
