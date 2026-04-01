@@ -2,7 +2,7 @@ import React from "react";
 import './LandingScreen.css';
 
 
-function LandingScreen({ onSignupClick }) {
+function LandingScreen({ onSignupClick, onLoginClick }) {
     return (
         <div className="main-container">
             <div className="text-container">
@@ -10,7 +10,7 @@ function LandingScreen({ onSignupClick }) {
                 <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
 
                 <button className="create-button" onClick={onSignupClick}>Create Account</button>
-                <button className="login-button">Already Registered? Login</button>
+                <button className="login-button" onClick={onLoginClick}>Already Registered? Login</button>
             </div>
 
         </div>
