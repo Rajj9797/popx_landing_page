@@ -1,31 +1,100 @@
+.signup-main-container {
+    width: 30%;
+    height: 90vh;
+    border: 1px solid gray;
+    margin: 30px 2px;
+    display: flex;
+    flex-direction: column;
+    justify-content:first baseline;
+    align-items: left;
+    text-align: left;
+    border-radius: 5px;
+
+    padding: 10px;
+    position: relative;
+}
+
+.signup-head {
+    width: 50%;
+}
+
 .coolinput {
-  display: flex;
-  flex-direction: column;
-  width: fit-content;
-  position: static;
-  max-width: 240px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    position: static;
+    max-width: 240px;
 }
 
 .coolinput label.text {
-  font-size: 0.75rem;
-  color: #818CF8;
-  font-weight: 700;
-  position: relative;
-  top: 0.5rem;
-  margin: 0 0 0 7px;
-  padding: 0 3px;
-  background: #e8e8e8;
-  width: fit-content;
+    font-size: 0.75rem;
+    color: #6c25ff;
+    font-weight: 700;
+    position: relative;
+    top: 0.5rem;
+    margin: 0 0 0 7px;
+    padding: 0 3px;
+    background: #fff;
+    width: fit-content;
+}
+
+.coolinput label.text {
+    font-size: 0.75rem;
+    color: #6c25ff;
+    font-weight: 700;
+    position: relative;
+    top: 0.5rem;
+    margin: 0 0 0 7px;
+    padding: 0 3px;
+    background: #fff;
+    width: fit-content;
 }
 
 .coolinput input[type=text].input {
-  padding: 11px 10px;
-  font-size: 0.75rem;
-  border: 2px #818CF8 solid;
-  border-radius: 5px;
-  background: #e8e8e8;
+    width: 100%;
+    padding: 11px 10px;
+    font-size: 0.75rem;
+    border: 1px gray solid;
+    border-radius: 5px;
 }
 
-.coolinput input[type=text].input:focus {
-  outline: none;
+.coolinput input[type=email].input {
+    width: 100%;
+    padding: 11px 10px;
+    font-size: 0.75rem;
+    border: 1px gray solid;
+    border-radius: 5px;
+}
+
+
+.coolinput input[type=tel].input {
+    width: 100%;
+    padding: 11px 10px;
+    font-size: 0.75rem;
+    border: 1px gray solid;
+    border-radius: 5px;
+}
+
+.coolinput input[type=password].input {
+    width: 100%;
+    padding: 11px 10px;
+    font-size: 0.75rem;
+    border: 1px gray solid;
+    border-radius: 5px;
+}
+
+.radio-options {
+    margin-top: 15px;
+
+}
+
+.submit-button {
+    position: absolute;
+    bottom: 30px;
+    width: 95%;
+    background-color: #6c25ff;
+    color: #fff;
+    height: 40px;
+    border-radius: 5px;
+    cursor: pointer;
 }
