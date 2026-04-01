@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import './SignupScreen.css';
 
-function SignupScreen({ onBackClick }) {
+function SignupScreen({ onSubmitClick }) {
     const [formData, setFormData] = useState({
         name: '',
         phone: '',
@@ -22,6 +22,7 @@ function SignupScreen({ onBackClick }) {
     const handleSubmit = (e) => {
         e.preventDefault();
         console.log('Form submitted:', formData);
+        onSubmitClick();
     };
 
     return (
@@ -122,7 +123,7 @@ function SignupScreen({ onBackClick }) {
                     </div>
                 </div>
 
-                <button type="submit" className="submit-button">Create Account</button>
+                <button type="submit" className="submit-button" onClick={onSubmitClick}>Create Account</button>
             </form>
         </div>
     )
